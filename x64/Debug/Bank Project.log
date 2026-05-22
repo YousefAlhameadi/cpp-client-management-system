@@ -1,0 +1,5 @@
+﻿  Bank Project.cpp
+C:\Users\yousefs user\source\repos\Bank Project\Bank Project\Bank Project.cpp(186,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\yousefs user\source\repos\Bank Project\Bank Project\Bank Project.cpp(134,1): warning C4715: 'AskToAddMoreClients': not all control paths return a value
+C:\Users\yousefs user\source\repos\Bank Project\Bank Project\Bank Project.cpp(74,1): warning C4715: 'UserSelection': not all control paths return a value
+  Bank Project.vcxproj -> C:\Users\yousefs user\source\repos\Bank Project\x64\Debug\Bank Project.exe

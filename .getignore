@@ -1,0 +1,7 @@
+# Ignore executable files and build folders
+*.exe
+*.obj
+*.o
+.vs/
+out/
+build/
