@@ -1,8 +1,10 @@
 #  C++ Bank Client Management System
 
+
 ##  Overview
 A fully functional CRUD (Create, Read, Update, Delete) banking management system built entirely from scratch in C++. 
-Instead of using external database libraries like SQL, this project utilizes C++ File I/O (`ifstream` / `ofstream`) to build a persistent, custom text-based database. 
+
+To deeply understand how data storage works under the hood, this project utilizes pure C++ File I/O (`ifstream` / `ofstream`) to build a persistent, custom text-based database, rather than relying on pre-built external libraries.
 
 ##  Features
 * **Add Clients:** Dynamically accepts user input and appends it to a secure local text file.
